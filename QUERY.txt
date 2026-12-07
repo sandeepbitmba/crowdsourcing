@@ -1,0 +1,6 @@
+
+1. TITLE-ABS-KEY( ( "crowdsourcing" OR "crowd-sourcing" OR "crowd sourcing" OR "open innovation" OR "human computation" OR "collective intelligence" OR "wisdom of crowds" ) AND ( operations OR operational OR workflow OR "task allocation" OR "task assignment" OR coordination OR "quality control" OR "resource allocation" OR "worker behavior" OR incentives OR participation OR efficiency OR platform OR workforce OR "online labor market" OR "gig economy" ) ) AND PUBYEAR > 2014 AND PUBYEAR < 2027 AND ( LIMIT-TO ( DOCTYPE,"ar" ) ) AND ( LIMIT-TO ( LANGUAGE,"English" ) )
+
+
+
+2. 
